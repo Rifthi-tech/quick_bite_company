@@ -23,7 +23,7 @@ QuickBite is a food ordering start-up in Colombo. Customers choose items from a 
 - After saving an order, Ordering publishes an `OrderPlaced` event. Notification and Loyalty react to it. Ordering never calls them directly.
 - The event bus catches errors from each listener. If the SMS service fails, the order is still placed and the loyalty points are still added.
 
-See `diagram.png` for the component diagram and `ADR.docx` for the architecture decision record.
+See `modular_monolith_diagram.drawio.png` for the component diagram and `ADR_modular_monolith_ for_QuickBite.docx` for the architecture decision record.
 
 ## Business rules
 
@@ -54,12 +54,12 @@ The program runs five test orders:
 
 Final loyalty points: **Nimal 24, Amaya 2, Kasun 0**.
 
-A screenshot of a test run is in `test-run.png`.
+A screenshot of a test run is in `test_run.png`.
 
 ## Files
 
 ```
 event_bus.py   menu.py   payment.py   ordering.py
 notification.py   loyalty.py   main.py
-diagram.png    ADR.docx    test-run.png
+modular_monolith_diagram.drawio.png    ADR_modular_monolith_ for_QuickBite.docx    test_run.png
 ```
